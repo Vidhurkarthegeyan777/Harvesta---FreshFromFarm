@@ -12,3 +12,23 @@ __pycache__/
 .venv/
 venv/
 .streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*.backup
+*.backup*
+
+# macOS files
+.DS_Store
+
+# Environment files
+.env.*
