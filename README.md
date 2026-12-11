@@ -131,7 +131,7 @@ python -m compileall -q app.py ffm views
 | Paul Raj | Backend development |
 | Thirupura Devi | Database management |
 | Kabinesh | AI/ML development and research |
-| Vidhur Karthegeyan | Software testing, GitHub management, and project presentation |
+| Vidhur Karthegeyan VN | Software testing & GitHub management |
 
 ## 7. Future improvements
 
