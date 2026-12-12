@@ -187,10 +187,10 @@ def seed_demo() -> None:
             ("Platform Admin", "admin@freshfromfarm.test", "9000000000", hash_password("admin1234"), "admin", "Pune"),
         )
         farmers = [
-            ("Ramesh Patil", "ramesh@farm.test", "9800000001", "Nashik", "Patil Organic Farm", 1),
-            ("Lakshmi Devi", "lakshmi@farm.test", "9800000002", "Mysuru", "Lakshmi Green Acres", 1),
-            ("Gurpreet Singh", "gurpreet@farm.test", "9800000003", "Ludhiana", "Singh Grain House", 1),
-            ("Anita Kale", "anita@farm.test", "9800000004", "Satara", "Kale Dairy", 0),  # awaits approval
+            ("Ramesh Patil", "ramesh@farm.test", "9800000001", "Coimbatore", "Patil Organic Farm", 1),
+            ("Lakshmi Devi", "lakshmi@farm.test", "9800000002", "Madurai", "Lakshmi Green Acres", 1),
+            ("Gurpreet Singh", "gurpreet@farm.test", "9800000003", "Pollachi", "Singh Grain House", 1),
+            ("Anita Kale", "anita@farm.test", "9800000004", "Salem", "Kale Dairy", 0),  # awaits approval
         ]
         fid = {}
         for name, email, phone, loc, farm, ver in farmers:
